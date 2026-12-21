@@ -15,6 +15,8 @@ Motor local de búsqueda de código para agentes de IA, por el protocolo MCP. Pr
 [![React](https://img.shields.io/badge/React-19-61DAFB.svg)](https://react.dev/)
 [![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-v4-38B2AC.svg)](https://tailwindcss.com/)
 [![Protocol](https://img.shields.io/badge/MCP-Protocol%202.0-purple.svg)](https://modelcontextprotocol.io/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-enmanuelreynoso23-synrag-9b63f91a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-enmanuelreynoso23-synrag-9b63f91a)
+
 
 ---
 

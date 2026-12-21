@@ -9,6 +9,8 @@
 [![MCP](https://img.shields.io/badge/MCP-server-purple.svg)](https://modelcontextprotocol.io/)
 [![Tree-sitter](https://img.shields.io/badge/Tree--sitter-AST-green.svg)](https://tree-sitter.github.io/)
 [![LanceDB](https://img.shields.io/badge/LanceDB-BM25-00E5FF.svg)](https://lancedb.com/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-enmanuelreynoso23-synrag-9b63f91a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-enmanuelreynoso23-synrag-9b63f91a)
+
 
 <p align="center"><img src="docs/demo.gif" alt="SynRAG demo: indexing Flask and Hono, then asking for SecureCookieSessionInterface open_session returns that exact method first" width="600"></p>
 
